@@ -1,0 +1,12 @@
+{
+  "name": "webrtc-transcribe-server",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test index.test.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
